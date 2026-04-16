@@ -1,0 +1,544 @@
+{
+  "figures": [
+    {
+      "id": 1,
+      "title": "LEGO Marvel Spider-Man Minifigure with Web Backpack - Genuine",
+      "description": "Genuine LEGO Marvel Spider-Man minifigure with web shooter/backpack attachment. Classic red and blue suit. From a smoke-free home, adult owned, minifigure only (no additional pieces unless shown). Combine postage available for multiple figures.",
+      "category": "Marvel",
+      "priceLow": 4,
+      "priceHigh": 8,
+      "images": ["PXL_20260413_072950235.PORTRAIT.ORIGINAL.jpg", "PXL_20260413_072957518.PORTRAIT.ORIGINAL.jpg"]
+    },
+    {
+      "id": 2,
+      "title": "LEGO Marvel Spider-Man Classic Red & Blue Minifigure - Genuine",
+      "description": "Genuine LEGO Marvel Spider-Man minifigure, classic red/blue suit with spider symbol. Excellent condition. Smoke-free home. Minifigure only as pictured. Combine postage available.",
+      "category": "Marvel",
+      "priceLow": 6,
+      "priceHigh": 10,
+      "images": ["PXL_20260413_073019162.jpg", "PXL_20260413_073024144.jpg"]
+    },
+    {
+      "id": 3,
+      "title": "LEGO Marvel Miles Morales Spider-Man Minifigure - Genuine",
+      "description": "Genuine LEGO Marvel Miles Morales Spider-Man minifigure. Black suit with red spider. Excellent condition, from smoke-free home. Minifigure only as pictured.",
+      "category": "Marvel",
+      "priceLow": 10,
+      "priceHigh": 18,
+      "images": ["PXL_20260413_073031533.jpg", "PXL_20260413_073034604.jpg"]
+    },
+    {
+      "id": 4,
+      "title": "LEGO Marvel Gamora Minifigure Guardians of the Galaxy - Genuine",
+      "description": "Genuine LEGO Marvel Gamora minifigure from Guardians of the Galaxy. Two-tone hair, green face. Excellent condition, smoke-free home.",
+      "category": "Marvel",
+      "priceLow": 8,
+      "priceHigh": 15,
+      "images": ["PXL_20260413_073041765.jpg", "PXL_20260413_073050641.jpg"]
+    },
+    {
+      "id": 5,
+      "title": "LEGO Marvel Star-Lord Minifigure with Blasters - Guardians of the Galaxy",
+      "description": "Genuine LEGO Marvel Star-Lord (Peter Quill) minifigure with twin blasters. Excellent condition, from smoke-free home. Minifigure and accessories as pictured.",
+      "category": "Marvel",
+      "priceLow": 10,
+      "priceHigh": 20,
+      "images": ["PXL_20260413_073103286.jpg", "PXL_20260413_073114429.jpg", "PXL_20260413_073129144.jpg"]
+    },
+    {
+      "id": 6,
+      "title": "LEGO Marvel Teen Groot Minifigure - Guardians of the Galaxy",
+      "description": "Genuine LEGO Marvel teen Groot minifigure, brown figure. Excellent condition, smoke-free home. As pictured.",
+      "category": "Marvel",
+      "priceLow": 6,
+      "priceHigh": 12,
+      "images": ["PXL_20260413_073148832.jpg", "PXL_20260413_073152010.jpg"]
+    },
+    {
+      "id": 7,
+      "title": "LEGO Marvel Iron Man Mark 5 Minifigure Silver Centurion - Genuine",
+      "description": "Genuine LEGO Marvel Iron Man minifigure with silver/red armour. Includes full helmet. Excellent condition, smoke-free home.",
+      "category": "Marvel",
+      "priceLow": 10,
+      "priceHigh": 18,
+      "images": ["PXL_20260413_073157985.jpg", "PXL_20260413_073201097.jpg", "PXL_20260413_073207830.jpg", "PXL_20260413_073216538.jpg"]
+    },
+    {
+      "id": 8,
+      "title": "LEGO Marvel Infinity Gauntlet Display - Thanos Gauntlet",
+      "description": "LEGO Marvel Infinity Gauntlet display piece with all six Infinity Stones. From set 76191 or similar. Excellent condition, smoke-free home.",
+      "category": "Marvel",
+      "priceLow": 15,
+      "priceHigh": 25,
+      "images": ["PXL_20260413_073237770.jpg", "PXL_20260413_073243395.jpg", "PXL_20260413_073248816.jpg", "PXL_20260413_073253134.jpg"]
+    },
+    {
+      "id": 9,
+      "title": "LEGO Marvel Rocket Raccoon Minifigure - Guardians of the Galaxy",
+      "description": "Genuine LEGO Marvel Rocket Raccoon minifigure with blaster. Excellent condition, smoke-free home.",
+      "category": "Marvel",
+      "priceLow": 8,
+      "priceHigh": 15,
+      "images": ["PXL_20260413_073312894.jpg", "PXL_20260413_073318446.MP.jpg"]
+    },
+    {
+      "id": 10,
+      "title": "LEGO Harry Potter Draco Malfoy Minifigure with Wand & Scabbers",
+      "description": "Genuine LEGO Harry Potter Draco Malfoy minifigure in Slytherin uniform with wand. Additional turkey piece included as pictured. Excellent condition, smoke-free home.",
+      "category": "Harry Potter",
+      "priceLow": 6,
+      "priceHigh": 12,
+      "images": ["PXL_20260413_073331415.jpg", "PXL_20260413_073342802.jpg", "PXL_20260413_074118924.jpg"]
+    },
+    {
+      "id": 11,
+      "title": "LEGO Star Wars Kylo Ren Minifigure with Cross-Guard Lightsaber",
+      "description": "Genuine LEGO Star Wars Kylo Ren minifigure with red cross-guard lightsaber. Classic helmet version. Excellent condition, from smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 10,
+      "priceHigh": 18,
+      "images": ["PXL_20260413_073403369.jpg", "PXL_20260413_073415414.jpg", "PXL_20260413_073429684.MP.jpg"]
+    },
+    {
+      "id": 12,
+      "title": "LEGO Star Wars First Order Stormtrooper Minifigure with Blaster",
+      "description": "Genuine LEGO Star Wars First Order Stormtrooper minifigure with blaster. Excellent condition, from smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 6,
+      "priceHigh": 10,
+      "images": ["PXL_20260413_073440569.jpg", "PXL_20260413_073455053.jpg", "PXL_20260413_073504132.jpg"]
+    },
+    {
+      "id": 13,
+      "title": "LEGO Star Wars First Order Officer Minifigure - The Force Awakens",
+      "description": "Genuine LEGO Star Wars First Order Officer minifigure in black uniform. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 6,
+      "priceHigh": 12,
+      "images": ["PXL_20260413_073555615.jpg", "PXL_20260413_073602989.jpg", "PXL_20260413_073608818.jpg"]
+    },
+    {
+      "id": 14,
+      "title": "LEGO Ninjago Jay Minifigure Blue Ninja with Gold Sword",
+      "description": "Genuine LEGO Ninjago Jay minifigure (blue ninja) with katana and elemental power piece. Dragon gi torso. Excellent condition, smoke-free home.",
+      "category": "Ninjago",
+      "priceLow": 5,
+      "priceHigh": 10,
+      "images": ["PXL_20260413_074132272.jpg", "PXL_20260413_164824143.jpg"]
+    },
+    {
+      "id": 15,
+      "title": "LEGO Star Wars TIE Fighter Pilot Minifigure First Order - Genuine",
+      "description": "Genuine LEGO Star Wars First Order TIE Fighter Pilot minifigure with helmet. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 6,
+      "priceHigh": 12,
+      "images": ["PXL_20260413_074541975.jpg"]
+    },
+    {
+      "id": 16,
+      "title": "LEGO Marvel Iron Man with Energy Wings / Armor Minifigure - Genuine",
+      "description": "Genuine LEGO Marvel Iron Man minifigure with translucent red energy wing/shard accessories. Excellent condition, smoke-free home.",
+      "category": "Marvel",
+      "priceLow": 12,
+      "priceHigh": 22,
+      "images": ["PXL_20260413_074601139.jpg", "PXL_20260413_074603787.jpg", "PXL_20260413_074615566.jpg", "PXL_20260413_074726174.jpg", "PXL_20260413_074729772.jpg"]
+    },
+    {
+      "id": 17,
+      "title": "LEGO Star Wars Geonosian Warrior Minifigure - Rare",
+      "description": "Genuine LEGO Star Wars Geonosian Warrior minifigure with staff/weapon. Sought-after figure. Excellent condition, from smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 20,
+      "priceHigh": 40,
+      "images": ["PXL_20260413_164821561.jpg"]
+    },
+    {
+      "id": 18,
+      "title": "LEGO Ninjago Skeleton Warrior Minifigure with Weapons",
+      "description": "Genuine LEGO Ninjago Skeleton warrior minifigure (Kruncha/Nuckal style) with weapons. Excellent condition, smoke-free home.",
+      "category": "Ninjago",
+      "priceLow": 4,
+      "priceHigh": 8,
+      "images": ["PXL_20260413_164834614.jpg"]
+    },
+    {
+      "id": 19,
+      "title": "LEGO Ninjago Nya Water Ninja Minifigure with Katana",
+      "description": "Genuine LEGO Ninjago Nya minifigure (water/blue ninja) with katana and power piece. Excellent condition, smoke-free home.",
+      "category": "Ninjago",
+      "priceLow": 5,
+      "priceHigh": 10,
+      "images": ["PXL_20260413_164842392.jpg"]
+    },
+    {
+      "id": 20,
+      "title": "LEGO Ninjago Zane White Ninja Minifigure Legacy - Genuine",
+      "description": "Genuine LEGO Ninjago Zane minifigure (white/ice ninja), Legacy version with katana. Excellent condition, smoke-free home.",
+      "category": "Ninjago",
+      "priceLow": 6,
+      "priceHigh": 12,
+      "images": ["PXL_20260413_164851446.jpg"]
+    },
+    {
+      "id": 21,
+      "title": "LEGO Ninjago Kai Red Ninja Legacy Minifigure with Katana",
+      "description": "Genuine LEGO Ninjago Kai minifigure (red/fire ninja), Legacy dragon gi with katana. Excellent condition, smoke-free home.",
+      "category": "Ninjago",
+      "priceLow": 5,
+      "priceHigh": 10,
+      "images": ["PXL_20260413_164924702.jpg"]
+    },
+    {
+      "id": 22,
+      "title": "LEGO Ninjago Cole Black Earth Ninja Minifigure - Legacy",
+      "description": "Genuine LEGO Ninjago Cole minifigure (black/earth ninja) with katana and claws. Excellent condition, smoke-free home.",
+      "category": "Ninjago",
+      "priceLow": 6,
+      "priceHigh": 12,
+      "images": ["PXL_20260413_164928476.jpg"]
+    },
+    {
+      "id": 23,
+      "title": "LEGO Nexo Knights Aaron Fox Minifigure - Genuine",
+      "description": "Genuine LEGO Nexo Knights minifigure with accessories. Excellent condition, smoke-free home.",
+      "category": "Other",
+      "priceLow": 3,
+      "priceHigh": 6,
+      "images": ["PXL_20260413_164930588.jpg"]
+    },
+    {
+      "id": 24,
+      "title": "LEGO Ninjago Golden Ninja Lloyd Minifigure with Spear & Hat",
+      "description": "Genuine LEGO Ninjago Golden Ninja Lloyd minifigure with spear and straw hat. Excellent condition, smoke-free home.",
+      "category": "Ninjago",
+      "priceLow": 10,
+      "priceHigh": 20,
+      "images": ["PXL_20260413_164933483.jpg"]
+    },
+    {
+      "id": 25,
+      "title": "LEGO Ninjago Sensei Wu Minifigure with Straw Hat & Staff",
+      "description": "Genuine LEGO Ninjago Sensei Wu minifigure with signature straw hat and bo staff. Excellent condition, smoke-free home.",
+      "category": "Ninjago",
+      "priceLow": 6,
+      "priceHigh": 12,
+      "images": ["PXL_20260413_164936933.jpg"]
+    },
+    {
+      "id": 26,
+      "title": "LEGO Ninjago Lloyd Green Ninja Minifigure - Legacy",
+      "description": "Genuine LEGO Ninjago Lloyd Green Ninja minifigure with shoulder armour and katana. Excellent condition, smoke-free home.",
+      "category": "Ninjago",
+      "priceLow": 6,
+      "priceHigh": 12,
+      "images": ["PXL_20260413_164950915.jpg", "PXL_20260413_165023237.MP.jpg"]
+    },
+    {
+      "id": 27,
+      "title": "LEGO Ninjago Serpentine Snake Warrior Minifigure - Rare",
+      "description": "Genuine LEGO Ninjago Serpentine snake warrior (Viper) minifigure with twin blades. Excellent condition, smoke-free home.",
+      "category": "Ninjago",
+      "priceLow": 6,
+      "priceHigh": 12,
+      "images": ["PXL_20260413_165012752.jpg"]
+    },
+    {
+      "id": 28,
+      "title": "LEGO Ninjago Overlord / Crystal King Minifigure with Crystal Sword",
+      "description": "Genuine LEGO Ninjago Overlord / Crystal King minifigure with horned helmet and crystal accessory. Excellent condition, smoke-free home.",
+      "category": "Ninjago",
+      "priceLow": 10,
+      "priceHigh": 18,
+      "images": ["PXL_20260413_165018338.jpg", "PXL_20260413_165027880.MP.jpg", "PXL_20260413_165047983.MP.jpg"]
+    },
+    {
+      "id": 29,
+      "title": "LEGO Ninjago Harumi / Quiet One Minifigure - Sons of Garmadon",
+      "description": "Genuine LEGO Ninjago Harumi (Quiet One / Princess) minifigure with white hair and purple katana. Excellent condition, smoke-free home.",
+      "category": "Ninjago",
+      "priceLow": 8,
+      "priceHigh": 15,
+      "images": ["PXL_20260413_165020899.jpg", "PXL_20260413_165052190.jpg"]
+    },
+    {
+      "id": 30,
+      "title": "LEGO Ninjago Shaman / Island Warrior Minifigure with Shield",
+      "description": "Genuine LEGO Ninjago Island Shaman minifigure with straw hat, staff and large shield. Excellent condition, smoke-free home.",
+      "category": "Ninjago",
+      "priceLow": 8,
+      "priceHigh": 14,
+      "images": ["PXL_20260413_165038953.jpg"]
+    },
+    {
+      "id": 31,
+      "title": "LEGO Star Wars Resistance X-Wing Pilot with Astromech Droid",
+      "description": "Genuine LEGO Star Wars Resistance X-Wing Pilot minifigure in orange flight suit with astromech droid. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 8,
+      "priceHigh": 15,
+      "images": ["PXL_20260413_165111132.jpg"]
+    },
+    {
+      "id": 32,
+      "title": "LEGO Star Wars Luke Skywalker Tatooine with R2-D2 Droid",
+      "description": "Genuine LEGO Star Wars Luke Skywalker (young, Tatooine outfit) minifigure with R2-D2 astromech droid. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 12,
+      "priceHigh": 20,
+      "images": ["PXL_20260413_165113254.jpg", "PXL_20260413_165119158.jpg"]
+    },
+    {
+      "id": 33,
+      "title": "LEGO Star Wars IG-88 Assassin Droid Minifigure - Bounty Hunter",
+      "description": "Genuine LEGO Star Wars IG-88 assassin droid minifigure. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 8,
+      "priceHigh": 15,
+      "images": ["PXL_20260413_165127305.jpg"]
+    },
+    {
+      "id": 34,
+      "title": "LEGO Star Wars Imperial Royal Guard Minifigure - Classic Red",
+      "description": "Genuine LEGO Star Wars Imperial Royal Guard minifigure with cape and red helmet. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 15,
+      "priceHigh": 30,
+      "images": ["PXL_20260413_165129734.jpg"]
+    },
+    {
+      "id": 35,
+      "title": "LEGO Star Wars Death Watch Mandalorian Minifigure with Blaster",
+      "description": "Genuine LEGO Star Wars Death Watch Mandalorian minifigure with blue visor and blaster. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 15,
+      "priceHigh": 25,
+      "images": ["PXL_20260413_165132802.MP.jpg", "PXL_20260413_165345775.MP.jpg"]
+    },
+    {
+      "id": 36,
+      "title": "LEGO Star Wars Armorer Mandalorian Minifigure - The Mandalorian",
+      "description": "Genuine LEGO Star Wars The Armorer Mandalorian minifigure with horned helmet from The Mandalorian. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 12,
+      "priceHigh": 22,
+      "images": ["PXL_20260413_165139571.jpg"]
+    },
+    {
+      "id": 37,
+      "title": "LEGO Star Wars Chewbacca Minifigure Wookiee with Crossbow",
+      "description": "Genuine LEGO Star Wars Chewbacca minifigure with crossbow. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 8,
+      "priceHigh": 15,
+      "images": ["PXL_20260413_165142018.jpg", "PXL_20260413_165211385.jpg"]
+    },
+    {
+      "id": 38,
+      "title": "LEGO Star Wars Imperial Death Trooper Minifigure - Rogue One",
+      "description": "Genuine LEGO Star Wars Imperial Death Trooper minifigure from Rogue One. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 15,
+      "priceHigh": 25,
+      "images": ["PXL_20260413_165144030.jpg"]
+    },
+    {
+      "id": 39,
+      "title": "LEGO Star Wars AT-ST Driver / Imperial Pilot Minifigure",
+      "description": "Genuine LEGO Star Wars Imperial AT-ST Driver minifigure with helmet and blaster. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 8,
+      "priceHigh": 15,
+      "images": ["PXL_20260413_165153964.MP.jpg"]
+    },
+    {
+      "id": 40,
+      "title": "LEGO Star Wars Gar Saxon Mandalorian Super Commando - Rare",
+      "description": "Genuine LEGO Star Wars Gar Saxon Mandalorian Super Commando minifigure with dual blasters. Rare and sought-after. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 20,
+      "priceHigh": 40,
+      "images": ["PXL_20260413_165200411.jpg"]
+    },
+    {
+      "id": 41,
+      "title": "LEGO Star Wars Imperial Shadow Trooper / Dark Trooper Minifigure",
+      "description": "Genuine LEGO Star Wars Dark Trooper / Shadow Trooper minifigure in all-black armour. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 10,
+      "priceHigh": 20,
+      "images": ["PXL_20260413_165204266.jpg"]
+    },
+    {
+      "id": 42,
+      "title": "LEGO Star Wars Tusken Raider Sand People Minifigure - Genuine",
+      "description": "Genuine LEGO Star Wars Tusken Raider (Sand Person) minifigure with bandolier. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 6,
+      "priceHigh": 12,
+      "images": ["PXL_20260413_165209285.jpg"]
+    },
+    {
+      "id": 43,
+      "title": "LEGO Star Wars Battle Droid Minifigure Tan - Clone Wars",
+      "description": "Genuine LEGO Star Wars Battle Droid minifigure (tan/sand). Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 3,
+      "priceHigh": 6,
+      "images": ["PXL_20260413_165215392.jpg"]
+    },
+    {
+      "id": 44,
+      "title": "LEGO Star Wars 501st Legion Clone Trooper Minifigure - Genuine",
+      "description": "Genuine LEGO Star Wars 501st Legion Clone Trooper minifigure with Phase 2 helmet and blaster. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 10,
+      "priceHigh": 18,
+      "images": ["PXL_20260413_165218656.jpg"]
+    },
+    {
+      "id": 45,
+      "title": "LEGO Star Wars Finn Minifigure with Lightsaber - The Force Awakens",
+      "description": "Genuine LEGO Star Wars Finn minifigure with blue lightsaber. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 8,
+      "priceHigh": 14,
+      "images": ["PXL_20260413_165224369.jpg"]
+    },
+    {
+      "id": 46,
+      "title": "LEGO Star Wars The Mandalorian Din Djarin Beskar Armor Minifigure",
+      "description": "Genuine LEGO Star Wars The Mandalorian (Din Djarin) minifigure in beskar armour with blaster. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 10,
+      "priceHigh": 18,
+      "images": ["PXL_20260413_165228758.jpg"]
+    },
+    {
+      "id": 47,
+      "title": "LEGO Star Wars Sniper / Scout Trooper Minifigure with Rifle",
+      "description": "Genuine LEGO Star Wars trooper minifigure with sniper rifle. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 8,
+      "priceHigh": 15,
+      "images": ["PXL_20260413_165232948.jpg", "PXL_20260413_165258796.jpg"]
+    },
+    {
+      "id": 48,
+      "title": "LEGO Star Wars Kylo Ren Unmasked Minifigure - Rise of Skywalker",
+      "description": "Genuine LEGO Star Wars Kylo Ren unmasked minifigure with cape. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 12,
+      "priceHigh": 20,
+      "images": ["PXL_20260413_165241972.jpg"]
+    },
+    {
+      "id": 49,
+      "title": "LEGO Star Wars The Mandalorian Heavy Infantry / Paz Vizsla Minifigure",
+      "description": "Genuine LEGO Star Wars The Mandalorian minifigure (heavy armour) with blaster and thermal detonator. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 12,
+      "priceHigh": 20,
+      "images": ["PXL_20260413_165249344.jpg"]
+    },
+    {
+      "id": 50,
+      "title": "LEGO Star Wars Yoda Minifigure Jedi Master - Genuine",
+      "description": "Genuine LEGO Star Wars Yoda minifigure. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 8,
+      "priceHigh": 15,
+      "images": ["PXL_20260413_165313852.MP.jpg"]
+    },
+    {
+      "id": 51,
+      "title": "LEGO Star Wars Rey Minifigure with BB-8 Droid - The Force Awakens",
+      "description": "Genuine LEGO Star Wars Rey (Starkiller Base/TFA outfit) minifigure with BB-8 droid and staff. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 10,
+      "priceHigh": 18,
+      "images": ["PXL_20260413_165316859.jpg"]
+    },
+    {
+      "id": 52,
+      "title": "LEGO Star Wars Imperial Officer Minifigure Dark Blue Uniform",
+      "description": "Genuine LEGO Star Wars Imperial Officer minifigure in dark blue uniform with cap. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 4,
+      "priceHigh": 8,
+      "images": ["PXL_20260413_165320399.jpg"]
+    },
+    {
+      "id": 53,
+      "title": "LEGO Star Wars Commander Cody 212th Clone Trooper Minifigure",
+      "description": "Genuine LEGO Star Wars Commander Cody 212th Attack Battalion Clone Trooper minifigure with blaster. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 15,
+      "priceHigh": 25,
+      "images": ["PXL_20260413_165323695.jpg"]
+    },
+    {
+      "id": 54,
+      "title": "LEGO Star Wars Snowtrooper Minifigure with Backpack & Blaster",
+      "description": "Genuine LEGO Star Wars Imperial Snowtrooper minifigure with backpack and blaster. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 8,
+      "priceHigh": 15,
+      "images": ["PXL_20260413_165332438.jpg"]
+    },
+    {
+      "id": 55,
+      "title": "LEGO Star Wars Astronaut / Space Minifigure with Jetpack",
+      "description": "Genuine LEGO Star Wars space minifigure with jetpack backpack. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 5,
+      "priceHigh": 10,
+      "images": ["PXL_20260413_165354768.jpg"]
+    },
+    {
+      "id": 56,
+      "title": "LEGO Star Wars Resistance X-Wing Pilots Lot of 3 with BB-8",
+      "description": "Three genuine LEGO Star Wars Resistance X-Wing pilots in orange flight suits, plus BB-8 droid. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 20,
+      "priceHigh": 35,
+      "images": ["PXL_20260413_165404813.jpg"]
+    },
+    {
+      "id": 57,
+      "title": "LEGO Star Wars Major Vonreg Red First Order TIE Pilot Minifigure",
+      "description": "Genuine LEGO Star Wars Major Vonreg / Red First Order TIE Pilot minifigure from Resistance. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 10,
+      "priceHigh": 18,
+      "images": ["PXL_20260413_165408530.MP.jpg"]
+    },
+    {
+      "id": 58,
+      "title": "LEGO Star Wars First Order Stormtrooper Minifigure with Blaster",
+      "description": "Genuine LEGO Star Wars First Order Stormtrooper minifigure with blaster. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 6,
+      "priceHigh": 10,
+      "images": ["PXL_20260413_165411772.MP.jpg"]
+    },
+    {
+      "id": 59,
+      "title": "LEGO Star Wars Poe Dameron Resistance Pilot Minifigure",
+      "description": "Genuine LEGO Star Wars Resistance Trooper / Pilot minifigure in orange helmet with blaster. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 8,
+      "priceHigh": 15,
+      "images": ["PXL_20260413_165414302.MP.jpg"]
+    },
+    {
+      "id": 60,
+      "title": "LEGO Star Wars The Mandalorian Din Djarin Minifigure - Genuine",
+      "description": "Genuine LEGO Star Wars The Mandalorian (Din Djarin) minifigure with blaster rifle. Excellent condition, smoke-free home.",
+      "category": "Star Wars",
+      "priceLow": 10,
+      "priceHigh": 18,
+      "images": ["PXL_20260413_165416321.jpg"]
+    }
+  ]
+}

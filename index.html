@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LEGO Minifigure Listings</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    margin: 0;
+    background: #f5f5f7;
+    color: #1d1d1f;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    padding: 12px 20px;
+    border-bottom: 1px solid #e0e0e0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  header h1 { margin: 0; font-size: 20px; }
+  .stats { font-size: 14px; color: #666; }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; }
+  .filter-btn {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    background: #fff;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+  }
+  .filter-btn.active { background: #007aff; color: #fff; border-color: #007aff; }
+  .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    transition: opacity 0.2s;
+  }
+  .card.done {
+    opacity: 0.5;
+    background: #e8f5e9;
+  }
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .done-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .done-label input { width: 18px; height: 18px; cursor: pointer; }
+  .category-tag {
+    display: inline-block;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    background: #f0f0f0;
+    margin-bottom: 6px;
+  }
+  .category-Marvel { background: #ffe0e0; }
+  .category-StarWars { background: #e0e8ff; }
+  .category-Ninjago { background: #e0ffe8; }
+  .category-HarryPotter { background: #fff0d0; }
+  .category-Other { background: #f0f0f0; }
+  .id-badge { font-size: 12px; color: #999; }
+  h2 { font-size: 16px; margin: 4px 0 8px; line-height: 1.3; }
+  .images {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    margin: 10px 0;
+    padding-bottom: 4px;
+  }
+  .images img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 6px;
+    cursor: pointer;
+    flex-shrink: 0;
+    border: 1px solid #e0e0e0;
+  }
+  .price {
+    font-size: 18px;
+    font-weight: 600;
+    color: #007aff;
+    margin: 8px 0;
+  }
+  .description {
+    font-size: 13px;
+    color: #444;
+    line-height: 1.4;
+    margin: 8px 0;
+    background: #fafafa;
+    padding: 8px;
+    border-radius: 6px;
+  }
+  .btn-row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  button.copy-btn {
+    padding: 6px 12px;
+    border: 1px solid #007aff;
+    background: #fff;
+    color: #007aff;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  button.copy-btn:hover { background: #007aff; color: #fff; }
+  button.copy-btn.success { background: #34c759; color: #fff; border-color: #34c759; }
+
+  /* Modal for full-size images */
+  .modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.9);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+  }
+  .modal.open { display: flex; }
+  .modal img { max-width: 90vw; max-height: 90vh; border-radius: 8px; }
+
+  .hide { display: none; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>LEGO Minifigure Listings</h1>
+    <div class="stats" id="stats">Loading…</div>
+  </div>
+  <div class="filters" id="filters"></div>
+  <div>
+    <button class="copy-btn" onclick="toggleDone()">Hide Done</button>
+    <button class="copy-btn" onclick="resetAll()">Reset Done</button>
+  </div>
+</header>
+
+<div class="container" id="container"></div>
+
+<div class="modal" id="modal" onclick="closeModal()">
+  <img id="modal-img" src="" alt="">
+</div>
+
+<script>
+let figures = [];
+let doneIds = new Set(JSON.parse(localStorage.getItem('doneIds') || '[]'));
+let activeFilter = 'All';
+let hideDone = false;
+
+async function loadData() {
+  const res = await fetch('data.json');
+  const data = await res.json();
+  figures = data.figures;
+  render();
+}
+
+function saveDone() {
+  localStorage.setItem('doneIds', JSON.stringify([...doneIds]));
+}
+
+function toggleFigureDone(id) {
+  if (doneIds.has(id)) doneIds.delete(id);
+  else doneIds.add(id);
+  saveDone();
+  render();
+}
+
+function toggleDone() {
+  hideDone = !hideDone;
+  render();
+}
+
+function resetAll() {
+  if (confirm('Reset all done marks?')) {
+    doneIds.clear();
+    saveDone();
+    render();
+  }
+}
+
+function copyText(text, btn) {
+  navigator.clipboard.writeText(text).then(() => {
+    const orig = btn.textContent;
+    btn.textContent = 'Copied!';
+    btn.classList.add('success');
+    setTimeout(() => {
+      btn.textContent = orig;
+      btn.classList.remove('success');
+    }, 1200);
+  });
+}
+
+function openModal(src) {
+  document.getElementById('modal-img').src = src;
+  document.getElementById('modal').classList.add('open');
+}
+function closeModal() {
+  document.getElementById('modal').classList.remove('open');
+}
+
+function render() {
+  const container = document.getElementById('container');
+  const categories = ['All', ...new Set(figures.map(f => f.category))];
+
+  // filter bar
+  const filterBar = document.getElementById('filters');
+  filterBar.innerHTML = categories.map(c => {
+    const count = c === 'All' ? figures.length : figures.filter(f => f.category === c).length;
+    return `<button class="filter-btn ${activeFilter === c ? 'active' : ''}" onclick="setFilter('${c}')">${c} (${count})</button>`;
+  }).join('');
+
+  const visible = figures.filter(f => {
+    if (activeFilter !== 'All' && f.category !== activeFilter) return false;
+    if (hideDone && doneIds.has(f.id)) return false;
+    return true;
+  });
+
+  document.getElementById('stats').textContent =
+    `${doneIds.size} of ${figures.length} listed · ${visible.length} showing`;
+
+  container.innerHTML = visible.map(f => {
+    const isDone = doneIds.has(f.id);
+    const catClass = 'category-' + f.category.replace(/\s+/g, '');
+    return `
+      <div class="card ${isDone ? 'done' : ''}">
+        <div class="card-header">
+          <div>
+            <span class="id-badge">#${f.id}</span>
+            <span class="category-tag ${catClass}">${f.category}</span>
+          </div>
+          <label class="done-label">
+            <input type="checkbox" ${isDone ? 'checked' : ''} onchange="toggleFigureDone(${f.id})">
+            Listed
+          </label>
+        </div>
+        <h2>${f.title}</h2>
+        <div class="price">£${f.priceLow}–${f.priceHigh}</div>
+        <div class="images">
+          ${f.images.map(img => `<img src="images/${img}" onclick="openModal(this.src)" alt="${f.title}">`).join('')}
+        </div>
+        <div class="description">${f.description}</div>
+        <div class="btn-row">
+          <button class="copy-btn" onclick="copyText(\`${f.title.replace(/`/g, '\\`')}\`, this)">Copy Title</button>
+          <button class="copy-btn" onclick="copyText(\`${f.description.replace(/`/g, '\\`')}\`, this)">Copy Description</button>
+          <button class="copy-btn" onclick="copyText('£${f.priceLow}-${f.priceHigh}', this)">Copy Price</button>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function setFilter(c) {
+  activeFilter = c;
+  render();
+}
+
+loadData();
+</script>
+</body>
+</html>
